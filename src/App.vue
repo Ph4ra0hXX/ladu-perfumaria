@@ -160,7 +160,7 @@ body {
 
 .header {
   text-align: center;
-  margin-bottom: 4rem;
+  margin-bottom: 1rem;
 }
 
 .logo {
