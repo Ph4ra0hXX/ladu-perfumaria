@@ -62,15 +62,15 @@ defineProps({
   font-family: "Barlow", sans-serif;
   font-weight: 900;
   color: var(--vt-c-purple);
-  font-size: 1.2rem;
+  font-size: 0.8rem;
   text-transform: uppercase;
 }
 
 .info p {
   margin: 0;
-  font-family: "Cormorant Garamond", serif;
-  color: #000;
-  font-size: 1rem;
+  font-family: Inter, sans-serif;
+  color: #999;
+  font-size: 0.7rem;
   font-weight: 600;
 }
 </style>
